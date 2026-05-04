@@ -178,7 +178,9 @@ p {
 .text-light {
   font-weight: 300;
 }
-
+.book-card {
+  cursor: pointer;
+}
 @media (max-width: 576px) {
   .auth-card,
   .form-card {
